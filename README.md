@@ -1,6 +1,6 @@
 # HAUS games — preview arcade
 
-Temporary play-test builds of the HAUS games (FLAPHAUS, STAKHAUS), made for YouTube Playables. Ads are placeholders labelled TEST AD. These are not the Playables builds.
+Temporary play-test builds of the HAUS games (FLAPHAUS, STAKHAUS and SORTHAUS), made for YouTube Playables. Ads are placeholders labelled TEST AD. These are not the Playables builds.
 
 Play: https://frhtysl.github.io/flaphaus-preview/
 

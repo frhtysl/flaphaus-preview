@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="700" viewBox="0 0 500 700">
+<rect width="500" height="700" fill="#efe6d6"/>
+<circle cx="420" cy="96" r="132" fill="#e4463b" stroke="#161616" stroke-width="8"/>
+<path d="M0 270h500v68H0z" fill="#2447c4" stroke="#161616" stroke-width="8"/>
+<path d="M45 450h125v138H45z" fill="#3ec98e" stroke="#161616" stroke-width="8"/>
+<circle cx="250" cy="515" r="68" fill="#f5b82e" stroke="#161616" stroke-width="8"/>
+<path d="M340 580l60-130 60 130z" fill="#ff8fc8" stroke="#161616" stroke-width="8" stroke-linejoin="round"/>
+<path d="M32 635h436v44H32z" fill="#fbf6ea" stroke="#161616" stroke-width="8"/>
+<text x="250" y="106" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="54" fill="#fbf6ea" stroke="#161616" stroke-width="5" paint-order="stroke">SORT</text>
+<text x="250" y="192" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="70" fill="#f5b82e" stroke="#161616" stroke-width="6" paint-order="stroke">HAUS</text>
+<text x="250" y="669" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="27" fill="#161616">MAGIC SORT</text>
+</svg>

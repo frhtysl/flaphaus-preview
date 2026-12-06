@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HAUS GAMES — preview arcade</title>
-<meta name="description" content="Play-test builds of the HAUS games: FLAPHAUS and STAKHAUS.">
+<meta name="description" content="Play-test builds of the HAUS games: FLAPHAUS, STAKHAUS and SORTHAUS.">
 <style>
   @font-face { font-family: "Archivo Black X"; src: url("fonts/Archivo-ExpBlack.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "Archivo Semi X"; src: url("fonts/Archivo-SemiExpBold.woff2") format("woff2"); font-display: swap; }
@@ -59,6 +59,7 @@
   .play { justify-self: start; margin-top: 4px; font-family: var(--display); font-size: 20px; padding: 12px 22px; min-height: 48px;
           border: 3px solid var(--ink); border-radius: 999px; box-shadow: 4px 4px 0 var(--ink); background: var(--yellow); }
   .card.stak .play { background: var(--mint); }
+  .card.sort .play { background: var(--sky); }
   .soon { opacity: .9; }
   .soon .cover { display: grid; place-items: center; background: var(--blue); }
   .soon .title { color: var(--ink); }
@@ -90,6 +91,14 @@
       <div class="meta">
         <div class="title">STAKHAUS</div>
         <div class="verb">TAP TO DROP · BUILD THE TOWER</div>
+        <span class="play">PLAY</span>
+      </div>
+    </a>
+    <a class="card sort" href="sorthaus/">
+      <img class="cover" src="covers/sorthaus.svg" alt="SORTHAUS: geometric runes sorted into colorful cauldrons" width="500" height="700">
+      <div class="meta">
+        <div class="title">SORTHAUS</div>
+        <div class="verb">TAP TO SORT · MATCH THE RUNES</div>
         <span class="play">PLAY</span>
       </div>
     </a>
