@@ -8,4 +8,5 @@ Play: https://frhtysl.github.io/flaphaus-preview/
 - `flaphaus/` — FLAPHAUS preview (from frhtysl/flaphaus)
 - `stakhaus/` — STAKHAUS preview (from frhtysl/haus-games)
 - `slicehaus/` — SLICEHAUS preview (from frhtysl/haus-games)
+- `sorthaus/` — SORTHAUS preview (from frhtysl/haus-games)
 - `fonts/` — Archivo (SIL OFL, see `fonts/OFL.txt`)
