@@ -1,13 +1,6 @@
-# HAUS games — preview arcade
+# HAUS games — public pages
 
-Temporary play-test builds of the HAUS games (FLAPHAUS, STAKHAUS, SLICEHAUS), made for YouTube Playables. Ads are placeholders labelled TEST AD. These are not the Playables builds.
+The play-test previews were taken down on 25 Dec 2026 (owner's decision).
 
-Play: https://frhtysl.github.io/flaphaus-preview/
-
-- `index.html` — launcher
-- `privacy/` — public privacy policy for the Android releases
-- `flaphaus/` — FLAPHAUS preview (from frhtysl/flaphaus)
-- `stakhaus/` — STAKHAUS preview (from frhtysl/haus-games)
-- `slicehaus/` — SLICEHAUS preview (from frhtysl/haus-games)
-- `sorthaus/` — SORTHAUS preview (from frhtysl/haus-games)
+- `privacy/` — public privacy policy for the Android releases. **Keep: Google Play links to it.**
 - `fonts/` — Archivo (SIL OFL, see `fonts/OFL.txt`)
